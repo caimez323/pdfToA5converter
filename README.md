@@ -11,5 +11,8 @@ Run
 
     pyInstaller --onefile --windowed --name Livret --add-data "diapo1.png;." --add-data "diapo2.png;." main.py
 
+Or
+
+    py -m PyInstaller --clean --onedir --windowed --name Livret --add-data "diapo1.png;." --add-data "diapo2.png;." main.py
 # Releases
 Just the .exe
